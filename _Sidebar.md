@@ -1,8 +1,9 @@
 # [Home](home)
 
 # [User Documentation](user-documentation)
-- [Setup](setup)
 - [Functionality](functionality)
+- [Setup & Run](setup-and-run)
+- [Configuration](configuration)
 - [Individualization](individualization)
 - [Examples](examples)
 
