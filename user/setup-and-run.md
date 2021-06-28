@@ -19,6 +19,6 @@
     4. Open .env and replace *YOUR_API_TOKEN* with the token you copied.
     5. Configure the source repository and target group in the config
 
-5. Before you can configure or run this tool you have to copy all the example config files inside the *resources/examples/config* folder to the *resources/config* folder in order to create your own config files. If you want to change the standard behaviour you can configure this tool by editing the configs. See the chapter [Configuration](configuration) for a detailed explanation.
+5. Before you can configure or run this tool you have to copy all the example config files inside the *resources/examples/config* folder to the *resources/config* folder in order to create your own config files. If you want to change the standard behaviour you can configure this tool by editing the configs.
 
 6. To run the application navigate into the root folder of this tool and run ```npm start```. The repositories will now be generated.
