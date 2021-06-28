@@ -1,7 +1,7 @@
 # [Home](home)
 
 # User Documentation
-- [Functionality](user/functionality)
+- [Functionality](functionality)
 - [Features](user/features/features)
     - [Repository Generation](user/features/repository-generation)
     - [File Assignment](user/features/file-assignment)
