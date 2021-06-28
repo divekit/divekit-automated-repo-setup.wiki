@@ -2,16 +2,16 @@
 
 # User Documentation
 - [Functionality](functionality)
-- [Features](user/features/features)
-    - [Repository Generation](user/features/repository-generation)
-    - [File Assignment](user/features/file-assignment)
-    - [File Converter](user/features/file-converter)
-    - [Test Overview](user/features/test-overview)
-    - [Repository Overview](user/features/repository-overview)
-    - [Solution Deletion](user/features/solution-deletion)
-    - [Individualization](user/features/individualization)
-- [Setup & Run](user/setup-and-run)
+- [Features](features)
+    - [Repository Generation](repository-generation)
+    - [File Assignment](file-assignment)
+    - [File Converter](file-converter)
+    - [Test Overview](test-overview)
+    - [Repository Overview](repository-overview)
+    - [Solution Deletion](solution-deletion)
+    - [Individualization](individualization)
+- [Setup & Run](setup-and-run)
 
 # Developer Documentation
-- [Components](dev/components)
-- [Design-Decisions](dev/design-decisions)
+- [Components](components)
+- [Design-Decisions](design-decisions)
