@@ -6,7 +6,7 @@ The tool *Divekit* implements a set of features which are used to automatically 
 | --- | --- | --- |
 | [Test Library](https://github.com/divekit/divekit-test-library) | Library which contains a set of generic tests for different testing purposes | Java (Kotlin) |
 | [Test Page Generator](https://github.com/divekit/divekit-test-page-generator) | Generates a test page which is hosted by Gitlab Pages based on maven surefire reports | Gitlab, Java (Kotlin), Maven |
-| [Divekit Language Server](https://github.com/divekit/divekit-language-server) | Supports Code-Completion for Divekit individualization variables | Divekit |
+| [Divekit Language Server](https://github.com/divekit/divekit-language-server) | Supports Code-Completion for Divekit generated individualization variables | Divekit |
 | [Divekit Language Plugin IntelliJ](https://github.com/divekit/divekit-language-plugin-intellij) | see above | Divekit Language Server, IntelliJ |
 | [Divekit Language Plugin VSCode](https://github.com/divekit/divekit-language-plugin-vscode) | see above | Divekit Language Server, VSCode |
 | [Access Manager](https://github.com/divekit/divekit-access-manager) | Manages repository rights for students and supervisors on Gitlab repositories | Gitlab |
