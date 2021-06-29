@@ -2,7 +2,7 @@
 
 # User Documentation
 - [Functionality](functionality)
-- [Features](features)
+- ## Features
     - [Repository Generation](repository-generation)
     - [File Assignment](file-assignment)
     - [File Converter](file-converter)
