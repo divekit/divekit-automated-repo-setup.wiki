@@ -11,6 +11,7 @@
     - [Repository Overview](repository-overview)
     - [Solution Deletion](solution-deletion)
     - [Individualization](individualization)
+    - [Individual Repository Persist](individual-repository-persist)
 - [Setup & Run](setup-and-run)
 
 # Developer Documentation

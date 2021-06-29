@@ -50,9 +50,6 @@ The corresponding config entry in the *originRepositoryConfig* would be:
             "//unsup": "throw new UnsupportedOperationException();"
         }
     }
-    .
-    .
-    .
 }
 ```
 
