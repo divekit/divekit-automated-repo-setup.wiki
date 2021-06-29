@@ -2,6 +2,7 @@
 
 # User Documentation
 - [Functionality](functionality)
+- [Configuration](configuration)
 - ## Features
     - [Repository Generation](repository-generation)
     - [File Assignment](file-assignment)
