@@ -1,1 +1,5 @@
 # File Converter
+
+If you want to convert or manipulate certain repository files during the repository generation process *File Converters* (*File Manipulators*) can be used. Currently there is only one type of File Manipulator available. Additional converters can be easily added by extending the codebase of the Divekit. The already existing File Manipulartor is called *UmletFileManipulator*. This manupulator is used to convert the individualized xml representations of [Umlet](https://www.umlet.com/) diagrams to image formats. This convert step can not be skipped because it is not possible to replace variables in image representations of umlet diagrams. Therefore the process of individualizing UML diagrams created with umlet is as follows:
+
+UML diagram with placeholder variables (xml) -> UML diagram with already replaced content (xml) -> UML diagram with already replaced content (image file format) 
