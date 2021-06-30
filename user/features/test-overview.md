@@ -6,7 +6,7 @@ Passed tests will be shown in green color and failed tests in red color. It is p
 
 An example test overview page could look like this:
 
-![](testseite.png)
+![](images/testseite.png)
 
 The overview page's URL is depending on the URL of the repository which contains the test. The following example shows how a pair of URLs could be:
 
