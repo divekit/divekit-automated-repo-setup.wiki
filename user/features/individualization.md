@@ -42,14 +42,14 @@ There are three types of variables:
     "ids": ["Wheel1", "Wheel2"],
     "objectVariations": [
         {
-            "id": "front_wheel",
+            "id": "FrontWheel",
             "Class": "FrontWheel",
             "RepoClass": "FrontWheelRepository",
             "SetToOne": "setFrontWheel",
             "SetToMany": "setFrontWheels"
         },
         {
-            "id": "back_wheel",
+            "id": "BackWheel",
             "Class": "BackWheel",
             "RepoClass": "BackWheelRepository",
             "SetToOne": "setBackWheel",
@@ -208,21 +208,21 @@ RelVehicleWheel1_Obj2SetToMany: 'setBackWheels',
 
 ```json
 {
-    "id": "Logic1",
+    "id": "VehicleLogic",
     "logicVariations": [
         {
             "id": "VehicleCrash",
-            "description": "Keep in mind that this text is just an example. \nThis is a new line" 
+            "Description": "Keep in mind that this text is just an example. \nThis is a new line" 
         },
         {
             "id": "VehicleShop",
-            "description": "The Vehicle Shop exercise was selected" 
+            "Description": "The Vehicle Shop exercise was selected" 
         }
     ]
 }
 ```
 
-Above example will generate only one variable which is called *Logic1Description*. The interesting part of the logic variations are the *ids*. If you add an *underscore* followed by such an *id* to the end of a file this file is only inserted into an individual repository if the said id was selected during the randomization. 
+Above example will generate only one variable which is called *VehicleLogicDescription*. The interesting part of the logic variations are the *ids*. If you add an *underscore* followed by such an *id* to the end of a file this file is only inserted into an individual repository if the said id was selected during the randomization. 
 
 e.g.: The file VehicleCrashTest_VehicleCrash.java is only inserted if the logic *VehicleCrash* was selected. The file VehicleShopTest_VehicleShop.java is only inserted if the logic *VehicleShop* was selected.
 
@@ -252,4 +252,62 @@ In the process of repository individualization all defined variables will be rep
 
 ## Variable Value Warnings
 
-If this feature is activated within the *repositoryConfig* the tool will spit out warnings which will inform you if there are suspicious variable values remaining after variable placeholders have been replaced. If for example a learner has to solve an exercise which contains Trucks instead of Cars (see config above) then the solution of this leaner should not contain variable values like "Car", "CarRepository", "setCar" or "setCars".
+If this feature is activated within the *repositoryConfig* the tool will spit out warnings which will inform you if there are suspicious variable values remaining after variable placeholders have been replaced. If for example a learner has to solve an exercise which contains Trucks instead of Cars (see config above) then the solution of this leaner should not contain variable values like "Car", "CarRepository", "setCar" or "setCars". In the *originRepositoryConfig* you can define a whitelist of file types which should be included in the warning process. Additionally an ignoreList can be configured. If a variable value is contained in one of the defined values inside the ignoreList this specific variable value will not trigger a warning. The following json is an example for the discussed configurable options:
+
+```json
+{
+    "warnings": {
+        "variableValueWarnings": {
+            "typeWhiteList": [
+                "json",
+                "java",
+                "md"
+            ],
+            "ignoreList": [
+                "name",
+                "type"
+            ]
+        }
+    }
+}
+```
+
+## Individual Repository Persist
+
+If you run the tool the default behaviour is that it will generate individual variables for each repository which is specified in the *repositoryConfig*. If you want to reuse already generated variables you can set "useSavedIndividualRepositories" to "true" and define a file name under "savedIndividualRepositoriesFileName". The file name is relative to the folder "resources/individual_repositories". These options are defined in the *repositoryConfig*:
+
+```json
+{
+    "individualRepositoryPersist": {
+        "useSavedIndividualRepositories": true,
+        "savedIndividualRepositoriesFileName": "individual_repositories_22-06-2021 12-58-31.json"
+    }
+}
+```
+
+A single entry in such an individual repositories file can be edited with a normal text editor and could look like this:
+
+
+```json
+{
+    "id": "67e6be38-ae36-4fbf-9d03-0993d97f7559",
+    "members": [
+        "user1"   
+    ],
+    "individualSelectionCollection": {
+        "individualObjectSelection": {
+            "Vehicle": "Truck",
+            "Wheel1": "BackWheel",
+            "Wheel1": "FrontWheel"
+        },
+        "individualRelationSelection": {
+            "Rel1": "RelVehicleWheel2",
+            "Rel2": "RelVehicleWheel1"
+        },
+        "individualLogicSelection": {
+            "VehicleLogic": "VehicleCrash"
+        }
+    }
+}
+```
+
